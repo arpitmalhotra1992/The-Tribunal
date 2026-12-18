@@ -1,0 +1,3 @@
+# Working instructions
+Read SPEC.md and AUDIT.md before changing code. Propose a small plan, list assumptions and identify which acceptance criteria the change tests. Preserve the four-to-three boundary in workflow.py. Never give the model shared chat history. Keep each role profile separate. Treat model replies as untrusted data.
+Use python3 -m unittest -v from the root. Keep routine tests offline. Do not weaken checks to pass a build. Keep provider keys on the server, outside Git, logs and browser output. Record the decision, changed behaviour, verification and remaining gaps in AUDIT.md. Never describe synthetic responses as live output.
