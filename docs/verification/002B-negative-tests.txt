@@ -1,0 +1,6 @@
+PASS: Incorrect limit of 119 detected.
+Detected by test_closing_120_words
+PASS: Incorrect limit of 121 detected.
+Detected by test_closing_121_words
+BOTH INJECTED FAULTS DETECTED
+Production implementation unchanged.

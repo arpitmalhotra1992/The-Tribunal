@@ -188,3 +188,33 @@ independent verification and negative testing.
 
 Reference:
 docs/agent-runs/003A-result.md
+
+## 23 December 2026 — Run 002B
+
+OpenCode generated advocate validation logic and
+20 associated tests.
+
+The agent exceeded its intended task scope and
+modified production code during test generation.
+
+Review identified incorrect word-count fixtures
+and a duplicated validation helper.
+
+ChatGPT-assisted corrections were applied and
+additional boundary checks were performed.
+
+Two deliberately incorrect word limits were tested
+in temporary directories. Both were detected.
+
+The generated tests are classified as regression
+tests because the agent also saw the implementation.
+
+Evidence:
+
+- docs/agent-runs/002B-result.md
+- docs/verification/002B-test-results.txt
+- docs/verification/002B-boundaries.txt
+- docs/verification/002B-negative-tests.txt
+
+Next task is judge validation followed by integration
+of the validation gates into the hearing workflow.

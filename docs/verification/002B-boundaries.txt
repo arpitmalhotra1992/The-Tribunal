@@ -1,0 +1,9 @@
+PASS: 1 words accepted correctly
+PASS: 119 words accepted correctly
+PASS: 120 words accepted correctly
+PASS: 121 words rejected correctly
+PASS: 125 words rejected correctly
+PASS: 500 words rejected correctly
+PASS: 121-word doubt accepted.
+PASS: Input integrity preserved.
+ALL INDEPENDENT BOUNDARY CHECKS PASSED
