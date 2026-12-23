@@ -395,3 +395,39 @@ References:
 - docs/agent-runs/005B-result.md
 - docs/verification/005B-provider-tests.txt
 - docs/verification/005B-all-tests.txt
+
+## 23 December 2026 — First live provider verification
+
+The provider successfully returned a structured
+courtroom announcement through OpenRouter.
+
+The response passed the expected status,
+non-empty content and word-count checks.
+
+Reference:
+
+- docs/verification/005B-live-inference.md
+
+## 23 December 2026 — Role profile preparation
+
+Prepared seven role specifications informed by
+the official Jon Snow Case Asset Pack.
+
+ChatGPT assisted with translating the character
+and philosophical requirements into implementation
+instructions.
+
+The four advocates should present distinctive,
+evidence-grounded arguments.
+
+The three judges must reason independently and
+must not be assigned predetermined verdicts.
+
+The application will retain the final judgment
+for the reader.
+
+Reference:
+
+- docs/agent-runs/006-role-profiles.md
+
+Implementation pending.
