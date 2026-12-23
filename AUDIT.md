@@ -218,3 +218,26 @@ Evidence:
 
 Next task is judge validation followed by integration
 of the validation gates into the hearing workflow.
+
+## 23 December 2026 — Judge validation preparation
+
+Prepared 26 judge validation test methods with
+ChatGPT assistance from the validation contract.
+
+The existing 45 regression tests passed before
+preparing the judge implementation task.
+
+The intended implementation will be generated
+through OpenCode in a separate temporary clone.
+
+Judge tests are excluded from the implementation
+workspace to reduce implementation bias.
+
+Acceptance requires passing tests and manual review.
+
+Reference:
+
+- test_judge.py
+- docs/agent-runs/003C-judge-validator.md
+
+Implementation pending.
