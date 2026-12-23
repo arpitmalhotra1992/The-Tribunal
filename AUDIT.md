@@ -347,3 +347,26 @@ Reference:
 - docs/agent-runs/005-openrouter-provider.md
 
 Implementation pending.
+
+## 23 December 2026 — Run 005 rejected
+
+The generated OpenRouter provider passed syntax
+verification but failed independent offline review.
+
+ChatGPT-assisted verification identified incorrect
+routing configuration, insufficient timeout handling,
+incomplete response validation and unsafe exception
+handling.
+
+The implementation was rejected before integration.
+
+The original candidate has been preserved.
+
+Run 005B will address these defects through OpenCode.
+
+References:
+
+- docs/agent-runs/artifacts/005-original-provider.txt
+- docs/agent-runs/005B-provider-corrections.md
+
+Correction pending.

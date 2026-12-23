@@ -1,0 +1,143 @@
+"""OpenRouter model client using only Python standard library."""
+
+import json
+import os
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.error import URLError, HTTPError
+
+
+class ProviderError(Exception):
+    """Exception raised for provider-related errors."""
+    pass
+
+
+def _get_api_key():
+    """Load API key from environment or local file.
+
+    Raises:
+        ProviderError: If neither source is available.
+    """
+    api_key = os.environ.get("OPENROUTER_API_KEY")
+    if api_key:
+        return api_key
+
+    config_dir = Path.home() / ".config" / "tribunal"
+    key_file = config_dir / "openrouter.key"
+    if key_file.exists():
+        with open(key_file, "r", encoding="utf-8") as f:
+            return f.read().strip()
+
+    raise ProviderError("Missing API credentials. Set OPENROUTER_API_KEY or place key in ~/.config/tribunal/openrouter.key")
+
+
+def _build_messages(system_prompt, payload):
+    """Construct fresh messages list for the request."""
+    messages = [
+        {"role": "system", "content": system_prompt},
+        {"role": "user", "content": json.dumps(payload)}
+    ]
+    return messages
+
+
+def complete(
+    system_prompt,
+    payload,
+    schema,
+    *,
+    model="openai/gpt-4.1-mini",
+    timeout=60,
+    max_tokens=1200
+):
+    """Request a completion from OpenRouter.
+
+    Args:
+        system_prompt: System instruction for the model.
+        payload: User payload to process (serialized as JSON).
+        schema: JSON schema for structured output response.
+        model: Model identifier (default: openai/gpt-4.1-mini).
+        timeout: Request timeout in seconds (default: 60).
+        max_tokens: Max tokens to generate (default: 1200).
+
+    Returns:
+        dict: Parsed response dictionary from the model.
+
+    Raises:
+        ProviderError: For any authentication, network, or parsing issues.
+    """
+    api_key = _get_api_key()
+
+    url = "https://openrouter.ai/api/v1/chat/completions"
+    headers = {
+        "HTTP-Referer": "https://example.com",
+        "X-Title": "Tribunal Provider",
+        "Authorization": f"Bearer {api_key}",
+        "Content-Type": "application/json"
+    }
+
+    messages = _build_messages(system_prompt, payload)
+
+    body = json.dumps({
+        "model": model,
+        "messages": messages,
+        "max_tokens": max_tokens,
+        "temperature": 0.5,
+        "response_format": {
+            "type": "json_schema",
+            "json_schema": {
+                "name": "tribunal_response",
+                "strict": True,
+                "schema": schema
+            }
+        },
+        "provider": "require_parameters"
+    }).encode("utf-8")
+
+    req = Request(url, data=body, headers=headers, method="POST")
+
+    try:
+        with urlopen(req, timeout=timeout) as response:
+            response_body = response.read().decode("utf-8")
+            response_data = json.loads(response_body)
+
+    except HTTPError as e:
+        status = e.code
+        if status == 401 or "authentication" in str(e).lower():
+            raise ProviderError("Authentication failed. Check API key.")
+        elif status == 429 or "rate limit" in str(e).lower():
+            raise ProviderError("Rate limit exceeded. Try again later.")
+        else:
+            try:
+                error_body = e.read().decode("utf-8")
+                if "insufficient credits" in error_body.lower():
+                    raise ProviderError("Insufficient credits.")
+            except Exception:
+                pass
+            raise ProviderError(f"HTTP {status}: {e}")
+
+    except URLError as e:
+        raise ProviderError(f"Network failure: {e.reason}")
+
+    except json.JSONDecodeError:
+        raise ProviderError("Invalid JSON response from model.")
+
+    try:
+        choices = response_data.get("choices")
+        if not choices or len(choices) == 0:
+            raise ProviderError("Missing response content.")
+
+        message = choices[0].get("message")
+        if not message:
+            raise ProviderError("Invalid response structure.")
+
+        content = message.get("content")
+        if not isinstance(content, str) or not content.strip():
+            raise ProviderError("Missing response content.")
+
+    except (KeyError, TypeError, IndexError) as e:
+        raise ProviderError("Invalid response structure.")
+
+    try:
+        return json.loads(content)
+    except json.JSONDecodeError:
+        raise ProviderError("Malformed JSON in response.")
