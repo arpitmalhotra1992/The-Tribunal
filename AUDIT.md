@@ -102,3 +102,23 @@ Decision: Retain test isolation and retry using the
 background service after confirming model discovery.
 
 Reference: docs/agent-runs/002-attempt-01.md
+
+## 23 December 2026 — Test generation decomposition
+
+Run 002 Attempt 02 encountered two response timeouts
+after successfully reading the specification.
+
+Decision: Divide the test-generation workload into
+three independently verifiable tasks.
+
+Run 002A will address charge sheet validation.
+
+The selected development model is
+opencode/deepseek-v4.1-flash-free.
+
+The model change is intended to evaluate an alternative
+to the local model that encountered generation timeouts.
+
+References:
+- docs/agent-runs/002-attempt-02.md
+- docs/agent-runs/002A-charge-tests.md
