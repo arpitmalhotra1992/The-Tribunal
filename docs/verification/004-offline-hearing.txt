@@ -1,0 +1,20 @@
+
+==========================================
+       THE TRIBUNAL - OFFLINE REHEARSAL
+==========================================
+Synthetic responses only
+
+1. Jon Snow - RESPONSE VALIDATED
+2. Tyrion Lannister - RESPONSE VALIDATED
+3. Daenerys Targaryen - RESPONSE VALIDATED
+4. Grey Worm - RESPONSE VALIDATED
+5. Judge A - Duty and Right - RESPONSE VALIDATED
+6. Judge B - Harm and Liberty - RESPONSE VALIDATED
+7. Judge C - Power and Responsibility - RESPONSE VALIDATED
+
+Advocate arguments: 4
+Independent rulings: 3
+Aggregate verdict: None
+Actual API calls: 0
+
+OFFLINE HEARING COMPLETED SUCCESSFULLY

@@ -293,3 +293,32 @@ Reference:
 - docs/agent-runs/004-hearing-engine.md
 
 Implementation pending.
+
+## 23 December 2026 — Validated hearing engine
+
+Pre-run commit: 07ad679
+
+OpenCode implemented the hearing engine by
+reusing workflow.run and the existing validators.
+
+A separate verification workspace was used
+before integration.
+
+The complete offline suite passed 75 tests.
+
+A synthetic hearing completed all four advocate
+calls and three judicial calls.
+
+No aggregate verdict was generated.
+
+No OpenRouter credits were consumed by the
+offline hearing.
+
+References:
+
+- docs/agent-runs/004-result.md
+- docs/verification/004-test-results.txt
+- docs/verification/004-offline-hearing.txt
+
+Next objective is role-specific instructions
+and server-side model integration.
