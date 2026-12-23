@@ -140,3 +140,28 @@ and retain the smaller, decomposed task scope.
 
 The next attempt will generate charge validation
 tests only, using a concise implementation.
+
+## 23 December 2026 — Run 002A completed
+
+OpenCode produced 14 independent charge validation tests.
+
+Review identified a missing import, insufficient mutation
+detection and incomplete type validation coverage.
+
+The corrected suite contains 22 test methods.
+
+Original output and reviewed tests have been retained.
+
+The initial test execution demonstrated the absence
+of the production validation module.
+
+## 23 December 2026 — Run 003A preparation
+
+Decision: Implement charge validation directly from
+the specification in a separate working directory.
+
+The implementation agent will not be supplied with
+the independently generated tests.
+
+Acceptance will be determined by independent tests
+and subsequent code review.
