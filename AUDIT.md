@@ -89,3 +89,16 @@ References:
 - docs/agent-runs/002-validation-tests.md
 
 Execution pending.
+
+## 23 December 2026 — Run 002, Attempt 01
+
+Independent test generation failed during model resolution.
+
+Direct inference confirmed that the local model works.
+Model discovery differed between the project directory
+and the isolated test workspace.
+
+Decision: Retain test isolation and retry using the
+background service after confirming model discovery.
+
+Reference: docs/agent-runs/002-attempt-01.md
