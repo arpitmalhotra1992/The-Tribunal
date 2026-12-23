@@ -165,3 +165,26 @@ the independently generated tests.
 
 Acceptance will be determined by independent tests
 and subsequent code review.
+
+## 23 December 2026 — Run 003A accepted
+
+OpenCode implemented charge sheet validation from
+the written validation contract in an isolated
+implementation workspace.
+
+The independent validation suite passed 22/22 tests.
+The workflow regression suite passed 3/3 tests.
+
+A controlled negative verification experiment disabled
+list validation in a temporary copy.
+
+Eight tests detected the injected defect.
+
+The original implementation subsequently passed
+all 25 tests.
+
+Decision: Accept the validator following code review,
+independent verification and negative testing.
+
+Reference:
+docs/agent-runs/003A-result.md

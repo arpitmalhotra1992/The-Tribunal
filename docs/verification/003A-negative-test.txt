@@ -1,0 +1,117 @@
+test_01_valid_charge_sheet (test_charge.ChargeValidationTestCase.test_01_valid_charge_sheet)
+Test case 1: Valid charge sheet. ... ok
+test_02_missing_case_id (test_charge.ChargeValidationTestCase.test_02_missing_case_id)
+Test case 2: Missing case_id. ... ok
+test_03_missing_defendant (test_charge.ChargeValidationTestCase.test_03_missing_defendant)
+Test case 3: Missing defendant. ... ok
+test_04_missing_deceased (test_charge.ChargeValidationTestCase.test_04_missing_deceased)
+Test case 4: Missing deceased. ... ok
+test_05_missing_question (test_charge.ChargeValidationTestCase.test_05_missing_question)
+Test case 5: Missing question. ... ok
+test_06_missing_source (test_charge.ChargeValidationTestCase.test_06_missing_source)
+Test case 6: Missing source. ... ok
+test_07_empty_facts_list (test_charge.ChargeValidationTestCase.test_07_empty_facts_list)
+Test case 7: Empty facts list. ... FAIL
+test_08_empty_open_questions_list (test_charge.ChargeValidationTestCase.test_08_empty_open_questions_list)
+Test case 8: Empty open_questions list. ... FAIL
+test_09_missing_evidence_rules (test_charge.ChargeValidationTestCase.test_09_missing_evidence_rules)
+Test case 9: Missing evidence_rules. ... ok
+test_10_whitespace_only_strings (test_charge.ChargeValidationTestCase.test_10_whitespace_only_strings)
+Test case 10: Whitespace-only required strings. ... ok
+test_11_incorrect_field_types (test_charge.ChargeValidationTestCase.test_11_incorrect_field_types)
+Test case 11: Incorrect field types. ... FAIL
+test_12_none_input (test_charge.ChargeValidationTestCase.test_12_none_input)
+Test case 12: None input. ... ok
+test_13_invalid_list_elements (test_charge.ChargeValidationTestCase.test_13_invalid_list_elements)
+Test case 13: Invalid list elements (empty strings). ... FAIL
+test_14_input_unchanged (test_charge.ChargeValidationTestCase.test_14_input_unchanged)
+Test case 14: Input remains unchanged (immutability). ... ok
+test_15_invalid_defendant_type (test_charge.ChargeValidationTestCase.test_15_invalid_defendant_type) ... ok
+test_16_invalid_facts_type (test_charge.ChargeValidationTestCase.test_16_invalid_facts_type) ... FAIL
+test_17_missing_facts (test_charge.ChargeValidationTestCase.test_17_missing_facts) ... ok
+test_18_missing_open_questions (test_charge.ChargeValidationTestCase.test_18_missing_open_questions) ... ok
+test_19_empty_evidence_rules (test_charge.ChargeValidationTestCase.test_19_empty_evidence_rules) ... FAIL
+test_20_whitespace_list_element (test_charge.ChargeValidationTestCase.test_20_whitespace_list_element) ... FAIL
+test_21_invalid_dictionary_input (test_charge.ChargeValidationTestCase.test_21_invalid_dictionary_input) ... ok
+test_22_invalid_evidence_rule_type (test_charge.ChargeValidationTestCase.test_22_invalid_evidence_rule_type) ... FAIL
+
+======================================================================
+FAIL: test_07_empty_facts_list (test_charge.ChargeValidationTestCase.test_07_empty_facts_list)
+Test case 7: Empty facts list.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xf/hy2ccbr53579ck8896_jr2lm0000gn/T/tmp.dF5ictNkZI/test_charge.py", line 63, in test_07_empty_facts_list
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_08_empty_open_questions_list (test_charge.ChargeValidationTestCase.test_08_empty_open_questions_list)
+Test case 8: Empty open_questions list.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xf/hy2ccbr53579ck8896_jr2lm0000gn/T/tmp.dF5ictNkZI/test_charge.py", line 70, in test_08_empty_open_questions_list
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_11_incorrect_field_types (test_charge.ChargeValidationTestCase.test_11_incorrect_field_types)
+Test case 11: Incorrect field types.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xf/hy2ccbr53579ck8896_jr2lm0000gn/T/tmp.dF5ictNkZI/test_charge.py", line 91, in test_11_incorrect_field_types
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_13_invalid_list_elements (test_charge.ChargeValidationTestCase.test_13_invalid_list_elements)
+Test case 13: Invalid list elements (empty strings).
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xf/hy2ccbr53579ck8896_jr2lm0000gn/T/tmp.dF5ictNkZI/test_charge.py", line 103, in test_13_invalid_list_elements
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_16_invalid_facts_type (test_charge.ChargeValidationTestCase.test_16_invalid_facts_type)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xf/hy2ccbr53579ck8896_jr2lm0000gn/T/tmp.dF5ictNkZI/test_charge.py", line 125, in test_16_invalid_facts_type
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_19_empty_evidence_rules (test_charge.ChargeValidationTestCase.test_19_empty_evidence_rules)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xf/hy2ccbr53579ck8896_jr2lm0000gn/T/tmp.dF5ictNkZI/test_charge.py", line 143, in test_19_empty_evidence_rules
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_20_whitespace_list_element (test_charge.ChargeValidationTestCase.test_20_whitespace_list_element)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xf/hy2ccbr53579ck8896_jr2lm0000gn/T/tmp.dF5ictNkZI/test_charge.py", line 149, in test_20_whitespace_list_element
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_22_invalid_evidence_rule_type (test_charge.ChargeValidationTestCase.test_22_invalid_evidence_rule_type)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/var/folders/xf/hy2ccbr53579ck8896_jr2lm0000gn/T/tmp.dF5ictNkZI/test_charge.py", line 159, in test_22_invalid_evidence_rule_type
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.001s
+
+FAILED (failures=8)

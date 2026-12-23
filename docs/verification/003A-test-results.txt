@@ -1,0 +1,44 @@
+test_01_valid_charge_sheet (test_charge.ChargeValidationTestCase.test_01_valid_charge_sheet)
+Test case 1: Valid charge sheet. ... ok
+test_02_missing_case_id (test_charge.ChargeValidationTestCase.test_02_missing_case_id)
+Test case 2: Missing case_id. ... ok
+test_03_missing_defendant (test_charge.ChargeValidationTestCase.test_03_missing_defendant)
+Test case 3: Missing defendant. ... ok
+test_04_missing_deceased (test_charge.ChargeValidationTestCase.test_04_missing_deceased)
+Test case 4: Missing deceased. ... ok
+test_05_missing_question (test_charge.ChargeValidationTestCase.test_05_missing_question)
+Test case 5: Missing question. ... ok
+test_06_missing_source (test_charge.ChargeValidationTestCase.test_06_missing_source)
+Test case 6: Missing source. ... ok
+test_07_empty_facts_list (test_charge.ChargeValidationTestCase.test_07_empty_facts_list)
+Test case 7: Empty facts list. ... ok
+test_08_empty_open_questions_list (test_charge.ChargeValidationTestCase.test_08_empty_open_questions_list)
+Test case 8: Empty open_questions list. ... ok
+test_09_missing_evidence_rules (test_charge.ChargeValidationTestCase.test_09_missing_evidence_rules)
+Test case 9: Missing evidence_rules. ... ok
+test_10_whitespace_only_strings (test_charge.ChargeValidationTestCase.test_10_whitespace_only_strings)
+Test case 10: Whitespace-only required strings. ... ok
+test_11_incorrect_field_types (test_charge.ChargeValidationTestCase.test_11_incorrect_field_types)
+Test case 11: Incorrect field types. ... ok
+test_12_none_input (test_charge.ChargeValidationTestCase.test_12_none_input)
+Test case 12: None input. ... ok
+test_13_invalid_list_elements (test_charge.ChargeValidationTestCase.test_13_invalid_list_elements)
+Test case 13: Invalid list elements (empty strings). ... ok
+test_14_input_unchanged (test_charge.ChargeValidationTestCase.test_14_input_unchanged)
+Test case 14: Input remains unchanged (immutability). ... ok
+test_15_invalid_defendant_type (test_charge.ChargeValidationTestCase.test_15_invalid_defendant_type) ... ok
+test_16_invalid_facts_type (test_charge.ChargeValidationTestCase.test_16_invalid_facts_type) ... ok
+test_17_missing_facts (test_charge.ChargeValidationTestCase.test_17_missing_facts) ... ok
+test_18_missing_open_questions (test_charge.ChargeValidationTestCase.test_18_missing_open_questions) ... ok
+test_19_empty_evidence_rules (test_charge.ChargeValidationTestCase.test_19_empty_evidence_rules) ... ok
+test_20_whitespace_list_element (test_charge.ChargeValidationTestCase.test_20_whitespace_list_element) ... ok
+test_21_invalid_dictionary_input (test_charge.ChargeValidationTestCase.test_21_invalid_dictionary_input) ... ok
+test_22_invalid_evidence_rule_type (test_charge.ChargeValidationTestCase.test_22_invalid_evidence_rule_type) ... ok
+test_failed_advocate_blocks_judges (test_workflow.Protocol.test_failed_advocate_blocks_judges) ... ok
+test_independent_inputs (test_workflow.Protocol.test_independent_inputs) ... ok
+test_invalid_ruling_fails_run (test_workflow.Protocol.test_invalid_ruling_fails_run) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.001s
+
+OK
