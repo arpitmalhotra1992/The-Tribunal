@@ -322,3 +322,28 @@ References:
 
 Next objective is role-specific instructions
 and server-side model integration.
+
+## 23 December 2026 — OpenRouter provider preparation
+
+The offline hearing engine passed 75 tests.
+
+The initial model selected for evaluation is
+openai/gpt-4.1-mini because of its structured
+output support and published token pricing.
+
+A single reusable provider client will serve
+all seven roles through fresh request contexts.
+
+Credentials remain outside the repository.
+
+The provider must reject malformed responses
+and propagate explicit failures.
+
+Automatic retries are excluded to control
+unexpected expenditure.
+
+Reference:
+
+- docs/agent-runs/005-openrouter-provider.md
+
+Implementation pending.
