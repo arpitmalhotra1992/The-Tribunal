@@ -111,3 +111,62 @@ def _validate_closing_word_count(closing, field_name="closing"):
     word_list = closing.split()
     if len(word_list) > 120:
         raise ValueError(f"field '{field_name}' exceeds maximum of 120 words (has {len(word_list)})")
+
+
+def validate_judge(response):
+    """Validate judge response with six required fields.
+
+    Required:
+        - verdict: exactly "JUSTIFIED" or "NOT JUSTIFIED"
+        - main_principle: non-empty string
+        - reasons: at least two non-empty strings
+        - strongest_objection: non-empty string
+        - response_to_objection: non-empty string
+        - doubt: non-empty string
+
+    Returns the original input dictionary when valid.
+    Raises ValueError when invalid.
+    """
+    if not isinstance(response, dict):
+        raise ValueError("response must be a dictionary")
+
+    required_fields = ["verdict", "main_principle", "reasons",
+                       "strongest_objection", "response_to_objection", "doubt"]
+
+    for field in required_fields:
+        if field not in response:
+            raise ValueError(f"missing required field: {field}")
+
+    # Validate verdict (exactly "JUSTIFIED" or "NOT JUSTIFIED")
+    verdict = response["verdict"]
+    if not isinstance(verdict, str):
+        raise ValueError("verdict must be a string")
+    if verdict not in ("JUSTIFIED", "NOT JUSTIFIED"):
+        raise ValueError(f"verdict must be exactly 'JUSTIFIED' or 'NOT JUSTIFIED', got '{verdict}'")
+
+    # Validate main_principle (non-empty string)
+    _validate_string(response["main_principle"], "main_principle")
+
+    # Validate reasons (at least two non-empty strings)
+    _validate_judge_reasons(response["reasons"], "reasons")
+
+    # Validate strongest_objection (non-empty string)
+    _validate_string(response["strongest_objection"], "strongest_objection")
+
+    # Validate response_to_objection (non-empty string)
+    _validate_string(response["response_to_objection"], "response_to_objection")
+
+    # Validate doubt (non-empty string)
+    _validate_string(response["doubt"], "doubt")
+
+    return response
+
+
+def _validate_judge_reasons(reasons, field_name="reasons"):
+    """Validate reasons is a list of at least two non-empty strings."""
+    if not isinstance(reasons, list):
+        raise ValueError(f"field '{field_name}' must be a list")
+    if len(reasons) < 2:
+        raise ValueError(f"field '{field_name}' must have at least 2 elements (has {len(reasons)})")
+    for i, reason in enumerate(reasons):
+        _validate_string(reason, f"{field_name}[{i}]")

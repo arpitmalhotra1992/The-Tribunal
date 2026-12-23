@@ -1,0 +1,8 @@
+PASS: Accepting one reason
+Detected by test_one_reason
+PASS: Rejecting two valid reasons
+Detected by test_justified
+PASS: Accepting an unknown verdict
+Detected by test_unknown_verdict
+ALL THREE INJECTED FAULTS DETECTED
+Production implementation unchanged.
