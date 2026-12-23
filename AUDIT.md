@@ -69,3 +69,23 @@ References:
 - docs/decisions/001-architecture-review.md
 
 Proposed next task: specification-based validation tests.
+
+## 23 December 2026 — Run 002 preparation
+
+Decision: Generate validation tests independently
+from the implementation.
+
+Reason: Tests derived from implementation can
+reproduce the same underlying mistake.
+
+A dedicated validation contract defines the public
+interface, expected behaviour and boundary cases.
+
+An isolated working directory will provide OpenCode
+with the specifications without production code.
+
+References:
+- docs/validation-contract.md
+- docs/agent-runs/002-validation-tests.md
+
+Execution pending.
