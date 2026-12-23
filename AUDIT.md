@@ -269,3 +269,27 @@ Evidence:
 
 Next objective is connecting all three validators
 to the four-advocate and three-judge workflow.
+
+## 23 December 2026 — Hearing engine preparation
+
+The three response validation functions have
+passed their offline verification gates.
+
+The next implementation connects charge, advocate
+and judge validation with the existing orchestration.
+
+Decision to retain workflow.run as the single
+orchestration mechanism avoids duplicating the
+four-advocate and three-judge sequencing logic.
+
+OpenRouter authentication has been verified
+separately. No credentials are stored in the
+repository.
+
+No live inference is required for this task.
+
+Reference:
+
+- docs/agent-runs/004-hearing-engine.md
+
+Implementation pending.
