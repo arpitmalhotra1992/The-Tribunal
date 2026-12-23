@@ -122,3 +122,21 @@ to the local model that encountered generation timeouts.
 References:
 - docs/agent-runs/002-attempt-02.md
 - docs/agent-runs/002A-charge-tests.md
+
+## 23 December 2026 — Run 002A, Attempt 01
+
+The hosted DeepSeek model was selected to evaluate
+an alternative to local generation.
+
+The provider rejected the request because its free
+usage allowance had been exhausted.
+
+No test code was generated.
+
+Pre-run commit: c437e36
+
+Decision: Return to the existing local Qwen model
+and retain the smaller, decomposed task scope.
+
+The next attempt will generate charge validation
+tests only, using a concise implementation.
