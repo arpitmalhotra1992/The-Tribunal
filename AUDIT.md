@@ -26,3 +26,25 @@ Task reference:
 docs/agent-runs/001-architecture-review.md
 
 OpenCode execution and verification remain pending.
+
+## 23 December 2026 — Run 001, Attempt 01
+
+OpenCode attempted the architectural review using
+the local Qwen 3.5 4B Q8 model.
+
+Execution failed because the available context
+window was insufficient.
+
+The active context was verified at 4096 tokens.
+
+A dedicated Tribunal model configuration was created
+with 32768 tokens and verified using Ollama.
+
+Decision: Retry the architectural review using the
+larger context window while retaining the same model.
+
+The first failure has been retained in the audit trail.
+
+Evidence:
+- docs/agent-runs/001-attempt-01.md
+- docs/lessons/context-window.md
