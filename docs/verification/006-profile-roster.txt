@@ -1,0 +1,49 @@
+
+==============================================
+           THE TRIBUNAL AGENT ROSTER
+==============================================
+
+Jon Snow — The Reluctant Protector
+Role ID: jon
+Prompt words: 315
+Prompt characters: 2116
+Unresolved placeholders: False
+
+Tyrion Lannister — The Strategist
+Role ID: tyrion
+Prompt words: 303
+Prompt characters: 2089
+Unresolved placeholders: False
+
+Daenerys Targaryen — The Betrayed Queen
+Role ID: daenerys
+Prompt words: 320
+Prompt characters: 2171
+Unresolved placeholders: False
+
+Grey Worm — The Soldier Demanding Justice
+Role ID: grey_worm
+Prompt words: 316
+Prompt characters: 2172
+Unresolved placeholders: False
+
+Judge A — Duty and Right
+Role ID: duty
+Prompt words: 350
+Prompt characters: 2418
+Unresolved placeholders: False
+
+Judge B — Harm and Liberty
+Role ID: harm
+Prompt words: 352
+Prompt characters: 2479
+Unresolved placeholders: False
+
+Judge C — Power and Responsibility
+Role ID: power
+Prompt words: 346
+Prompt characters: 2455
+Unresolved placeholders: False
+
+Total independent profiles: 7
+ALL SEVEN PROFILES VERIFIED

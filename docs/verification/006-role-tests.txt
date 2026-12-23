@@ -1,0 +1,10 @@
+test_contracts (test_roles.Roles.test_contracts) ... ok
+test_evidence (test_roles.Roles.test_evidence) ... ok
+test_identity (test_roles.Roles.test_identity) ... ok
+test_separation (test_roles.Roles.test_separation) ... ok
+test_unknown (test_roles.Roles.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

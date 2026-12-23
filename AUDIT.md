@@ -431,3 +431,30 @@ Reference:
 - docs/agent-runs/006-role-profiles.md
 
 Implementation pending.
+
+## 23 December 2026 — Role profiles accepted
+
+Pre-run commit: 47e47ed
+
+OpenCode generated seven distinct role profiles.
+
+Runtime review identified unresolved instruction
+placeholders despite successful syntax verification.
+
+ChatGPT-assisted corrections ensured that each
+role receives its identity, shared evidence rules
+and appropriate output instructions.
+
+The source episode and advocate field count
+were corrected.
+
+All 85 offline test methods passed.
+
+References:
+
+- roles.py
+- test_roles.py
+- docs/agent-runs/006-result.md
+- docs/verification/006-role-tests.txt
+- docs/verification/006-profile-roster.txt
+- docs/verification/006-all-tests.txt
