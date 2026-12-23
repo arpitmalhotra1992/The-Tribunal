@@ -48,3 +48,24 @@ The first failure has been retained in the audit trail.
 Evidence:
 - docs/agent-runs/001-attempt-01.md
 - docs/lessons/context-window.md
+
+## 23 December 2026 — Run 001, Attempt 02
+
+OpenCode completed the architectural review using the
+local 32K context model.
+
+Two attempted external-directory reads were rejected
+by the permission system. The agent subsequently read
+the correct repository files.
+
+The working tree remained clean after execution.
+
+Review identified incorrect recommendations concerning
+judge inputs, existing payload isolation and the
+advocate closing-statement word limit.
+
+References:
+- docs/agent-runs/001-attempt-02.md
+- docs/decisions/001-architecture-review.md
+
+Proposed next task: specification-based validation tests.
