@@ -1,0 +1,119 @@
+test_01_valid_charge_sheet (test_charge.ChargeValidationTestCase.test_01_valid_charge_sheet)
+Test case 1: Valid charge sheet. ... ok
+test_02_missing_case_id (test_charge.ChargeValidationTestCase.test_02_missing_case_id)
+Test case 2: Missing case_id. ... ok
+test_03_missing_defendant (test_charge.ChargeValidationTestCase.test_03_missing_defendant)
+Test case 3: Missing defendant. ... ok
+test_04_missing_deceased (test_charge.ChargeValidationTestCase.test_04_missing_deceased)
+Test case 4: Missing deceased. ... ok
+test_05_missing_question (test_charge.ChargeValidationTestCase.test_05_missing_question)
+Test case 5: Missing question. ... ok
+test_06_missing_source (test_charge.ChargeValidationTestCase.test_06_missing_source)
+Test case 6: Missing source. ... ok
+test_07_empty_facts_list (test_charge.ChargeValidationTestCase.test_07_empty_facts_list)
+Test case 7: Empty facts list. ... ok
+test_08_empty_open_questions_list (test_charge.ChargeValidationTestCase.test_08_empty_open_questions_list)
+Test case 8: Empty open_questions list. ... ok
+test_09_missing_evidence_rules (test_charge.ChargeValidationTestCase.test_09_missing_evidence_rules)
+Test case 9: Missing evidence_rules. ... ok
+test_10_whitespace_only_strings (test_charge.ChargeValidationTestCase.test_10_whitespace_only_strings)
+Test case 10: Whitespace-only required strings. ... ok
+test_11_incorrect_field_types (test_charge.ChargeValidationTestCase.test_11_incorrect_field_types)
+Test case 11: Incorrect field types. ... ok
+test_12_none_input (test_charge.ChargeValidationTestCase.test_12_none_input)
+Test case 12: None input. ... ok
+test_13_invalid_list_elements (test_charge.ChargeValidationTestCase.test_13_invalid_list_elements)
+Test case 13: Invalid list elements (empty strings). ... ok
+test_14_input_unchanged (test_charge.ChargeValidationTestCase.test_14_input_unchanged)
+Test case 14: Input remains unchanged (immutability). ... ok
+test_15_invalid_defendant_type (test_charge.ChargeValidationTestCase.test_15_invalid_defendant_type) ... ok
+test_16_invalid_facts_type (test_charge.ChargeValidationTestCase.test_16_invalid_facts_type) ... ok
+test_17_missing_facts (test_charge.ChargeValidationTestCase.test_17_missing_facts) ... ok
+test_18_missing_open_questions (test_charge.ChargeValidationTestCase.test_18_missing_open_questions) ... ok
+test_19_empty_evidence_rules (test_charge.ChargeValidationTestCase.test_19_empty_evidence_rules) ... ok
+test_20_whitespace_list_element (test_charge.ChargeValidationTestCase.test_20_whitespace_list_element) ... ok
+test_21_invalid_dictionary_input (test_charge.ChargeValidationTestCase.test_21_invalid_dictionary_input) ... ok
+test_22_invalid_evidence_rule_type (test_charge.ChargeValidationTestCase.test_22_invalid_evidence_rule_type) ... ok
+test_bad_charge_blocks_every_call (test_hearing.Hearing.test_bad_charge_blocks_every_call) ... ok
+test_malformed_output_stops_at_each_role (test_hearing.Hearing.test_malformed_output_stops_at_each_role) ... ok
+test_seven_isolated_calls_and_no_aggregate (test_hearing.Hearing.test_seven_isolated_calls_and_no_aggregate) ... ok
+test_timeout_and_clean_retry (test_hearing.Hearing.test_timeout_and_clean_retry) ... ok
+test_boolean_verdict (test_judge.JudgeValidationTests.test_boolean_verdict) ... ok
+test_empty_dictionary (test_judge.JudgeValidationTests.test_empty_dictionary) ... ok
+test_empty_reason (test_judge.JudgeValidationTests.test_empty_reason) ... ok
+test_empty_verdict (test_judge.JudgeValidationTests.test_empty_verdict) ... ok
+test_extra_verdict_whitespace (test_judge.JudgeValidationTests.test_extra_verdict_whitespace) ... ok
+test_input_unchanged (test_judge.JudgeValidationTests.test_input_unchanged) ... ok
+test_invalid_inputs (test_judge.JudgeValidationTests.test_invalid_inputs) ... ok
+test_justified (test_judge.JudgeValidationTests.test_justified) ... ok
+test_long_doubt_allowed (test_judge.JudgeValidationTests.test_long_doubt_allowed) ... ok
+test_lowercase_verdict (test_judge.JudgeValidationTests.test_lowercase_verdict) ... ok
+test_missing_fields (test_judge.JudgeValidationTests.test_missing_fields) ... ok
+test_nested_reason (test_judge.JudgeValidationTests.test_nested_reason) ... ok
+test_no_reasons (test_judge.JudgeValidationTests.test_no_reasons) ... ok
+test_none_fields (test_judge.JudgeValidationTests.test_none_fields) ... ok
+test_none_reason (test_judge.JudgeValidationTests.test_none_reason) ... ok
+test_not_justified (test_judge.JudgeValidationTests.test_not_justified) ... ok
+test_numeric_reason (test_judge.JudgeValidationTests.test_numeric_reason) ... ok
+test_one_reason (test_judge.JudgeValidationTests.test_one_reason) ... ok
+test_reasons_as_string (test_judge.JudgeValidationTests.test_reasons_as_string) ... ok
+test_reasons_as_tuple (test_judge.JudgeValidationTests.test_reasons_as_tuple) ... ok
+test_three_reasons (test_judge.JudgeValidationTests.test_three_reasons) ... ok
+test_unhashable_verdict (test_judge.JudgeValidationTests.test_unhashable_verdict) ... ok
+test_unknown_verdict (test_judge.JudgeValidationTests.test_unknown_verdict) ... ok
+test_whitespace_fields (test_judge.JudgeValidationTests.test_whitespace_fields) ... ok
+test_whitespace_reason (test_judge.JudgeValidationTests.test_whitespace_reason) ... ok
+test_wrong_string_types (test_judge.JudgeValidationTests.test_wrong_string_types) ... ok
+test_failures (test_provider.Provider.test_failures) ... ok
+test_file (test_provider.Provider.test_file) ... ok
+test_invalid (test_provider.Provider.test_invalid) ... ok
+test_key (test_provider.Provider.test_key) ... ok
+test_request (test_provider.Provider.test_request) ... ok
+test_all_fields_valid (test_validation.TestValidateAdvocate.test_all_fields_valid)
+Test with all six required fields and valid content. ... ok
+test_blank_arguments (test_validation.TestValidateAdvocate.test_blank_arguments)
+Test with blank arguments list. ... ok
+test_blank_position (test_validation.TestValidateAdvocate.test_blank_position)
+Test with blank position string. ... ok
+test_closing_119_words (test_validation.TestValidateAdvocate.test_closing_119_words)
+Test with 119 word closing (should pass - under limit). ... ok
+test_closing_120_words (test_validation.TestValidateAdvocate.test_closing_120_words)
+Test with exactly 120 word closing (should pass - at limit). ... ok
+test_closing_121_words (test_validation.TestValidateAdvocate.test_closing_121_words)
+Test with 121 word closing (should fail - over limit). ... ok
+test_four_arguments_only (test_validation.TestValidateAdvocate.test_four_arguments_only)
+Test with four arguments (should fail - exactly three required). ... ok
+test_invalid_element_in_arguments (test_validation.TestValidateAdvocate.test_invalid_element_in_arguments)
+Test with invalid element in arguments list. ... ok
+test_list_input (test_validation.TestValidateAdvocate.test_list_input)
+Test with list instead of dict. ... ok
+test_missing_arguments_field (test_validation.TestValidateAdvocate.test_missing_arguments_field)
+Test with missing arguments field. ... ok
+test_missing_closing (test_validation.TestValidateAdvocate.test_missing_closing)
+Test with missing closing field. ... ok
+test_missing_doubt (test_validation.TestValidateAdvocate.test_missing_doubt)
+Test with missing doubt field. ... ok
+test_missing_position_field (test_validation.TestValidateAdvocate.test_missing_position_field)
+Test with missing position field. ... ok
+test_missing_response_to_counterargument (test_validation.TestValidateAdvocate.test_missing_response_to_counterargument)
+Test with missing response_to_counterargument field. ... ok
+test_missing_strongest_counterargument (test_validation.TestValidateAdvocate.test_missing_strongest_counterargument)
+Test with missing strongest_counterargument field. ... ok
+test_non_dict_input (test_validation.TestValidateAdvocate.test_non_dict_input)
+Test with non-dict input. ... ok
+test_none_input (test_validation.TestValidateAdvocate.test_none_input)
+Test with None input. ... ok
+test_returns_same_object_no_mutation (test_validation.TestValidateAdvocate.test_returns_same_object_no_mutation)
+Test that validation returns the same object without mutation. ... ok
+test_two_arguments_only (test_validation.TestValidateAdvocate.test_two_arguments_only)
+Test with only two arguments (should fail). ... ok
+test_valid_121_word_doubt (test_validation.TestValidateAdvocate.test_valid_121_word_doubt)
+Test with valid 121-word doubt (should pass). ... ok
+test_failed_advocate_blocks_judges (test_workflow.Protocol.test_failed_advocate_blocks_judges) ... ok
+test_independent_inputs (test_workflow.Protocol.test_independent_inputs) ... ok
+test_invalid_ruling_fails_run (test_workflow.Protocol.test_invalid_ruling_fails_run) ... ok
+
+----------------------------------------------------------------------
+Ran 80 tests in 0.005s
+
+OK

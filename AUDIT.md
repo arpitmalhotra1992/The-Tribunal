@@ -370,3 +370,28 @@ References:
 - docs/agent-runs/005B-provider-corrections.md
 
 Correction pending.
+
+## 23 December 2026 — OpenRouter provider integration
+
+Pre-run commit: 3a773bd
+
+OpenCode produced a revised provider implementation.
+
+Further review revealed that syntax validation
+had passed despite a runtime import failure.
+
+Additional ChatGPT-assisted corrections addressed
+credential validation, provider errors and network
+connection failures.
+
+Five offline provider test methods were added.
+
+All 80 offline tests passed before acceptance.
+
+No live inference was performed during these tests.
+
+References:
+
+- docs/agent-runs/005B-result.md
+- docs/verification/005B-provider-tests.txt
+- docs/verification/005B-all-tests.txt

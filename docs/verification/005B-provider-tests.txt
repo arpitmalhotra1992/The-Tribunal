@@ -1,0 +1,10 @@
+test_failures (test_provider.Provider.test_failures) ... ok
+test_file (test_provider.Provider.test_file) ... ok
+test_invalid (test_provider.Provider.test_invalid) ... ok
+test_key (test_provider.Provider.test_key) ... ok
+test_request (test_provider.Provider.test_request) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK
